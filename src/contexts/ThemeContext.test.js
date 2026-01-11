@@ -17,7 +17,13 @@ describe('ThemeContext', () => {
     matchMediaMock = jest.fn();
     global.window.matchMedia = matchMediaMock;
 
-    document.documentElement.setAttribute = jest.fn();
+    // Mock classList instead of setAttribute
+    document.documentElement.classList = {
+      add: jest.fn(),
+      remove: jest.fn(),
+      toggle: jest.fn(),
+      contains: jest.fn()
+    };
   });
 
   afterEach(() => {
@@ -74,7 +80,7 @@ describe('ThemeContext', () => {
       expect(screen.getByText('Test Child')).toBeInTheDocument();
     });
 
-    it('should set data-theme attribute on mount', () => {
+    it('should add dark class to documentElement on mount with dark theme', () => {
       localStorageMock.getItem.mockReturnValue('dark');
       matchMediaMock.mockReturnValue({ matches: false });
 
@@ -82,7 +88,18 @@ describe('ThemeContext', () => {
         wrapper: ThemeProvider
       });
 
-      expect(document.documentElement.setAttribute).toHaveBeenCalledWith('data-theme', 'dark');
+      expect(document.documentElement.classList.add).toHaveBeenCalledWith('dark');
+    });
+
+    it('should not add dark class on mount with light theme', () => {
+      localStorageMock.getItem.mockReturnValue('light');
+      matchMediaMock.mockReturnValue({ matches: false });
+
+      renderHook(() => useTheme(), {
+        wrapper: ThemeProvider
+      });
+
+      expect(document.documentElement.classList.remove).toHaveBeenCalledWith('dark');
     });
 
     it('should save theme to localStorage on mount', () => {
@@ -147,7 +164,7 @@ describe('ThemeContext', () => {
       expect(localStorageMock.setItem).toHaveBeenCalledWith('theme', 'dark');
     });
 
-    it('should update data-theme attribute when theme changes', () => {
+    it('should update classList when theme changes', () => {
       localStorageMock.getItem.mockReturnValue('light');
       matchMediaMock.mockReturnValue({ matches: false });
 
@@ -159,7 +176,8 @@ describe('ThemeContext', () => {
         result.current.toggleTheme();
       });
 
-      expect(document.documentElement.setAttribute).toHaveBeenCalledWith('data-theme', 'dark');
+      expect(document.documentElement.classList.add).toHaveBeenCalledWith('dark');
+      expect(localStorageMock.setItem).toHaveBeenCalledWith('theme', 'dark');
     });
   });
 
