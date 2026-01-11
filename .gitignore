@@ -34,3 +34,6 @@ Thumbs.db
 
 # MCP configuration (contains secrets)
 .mcp.json
+
+# Auto Claude data directory
+.auto-claude/
