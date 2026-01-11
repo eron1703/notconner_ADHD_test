@@ -1,0 +1,39 @@
+{
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true
+  },
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Read(./**)",
+      "Write(./**)",
+      "Edit(./**)",
+      "Glob(./**)",
+      "Grep(./**)",
+      "Read(/Users/benjaminhippler/projects/_old_but_keep/ADHD_NOT_CONNER/.auto-claude/worktrees/tasks/002-add-light-and-dark-theme-support-to-this-app/**)",
+      "Write(/Users/benjaminhippler/projects/_old_but_keep/ADHD_NOT_CONNER/.auto-claude/worktrees/tasks/002-add-light-and-dark-theme-support-to-this-app/**)",
+      "Edit(/Users/benjaminhippler/projects/_old_but_keep/ADHD_NOT_CONNER/.auto-claude/worktrees/tasks/002-add-light-and-dark-theme-support-to-this-app/**)",
+      "Glob(/Users/benjaminhippler/projects/_old_but_keep/ADHD_NOT_CONNER/.auto-claude/worktrees/tasks/002-add-light-and-dark-theme-support-to-this-app/**)",
+      "Grep(/Users/benjaminhippler/projects/_old_but_keep/ADHD_NOT_CONNER/.auto-claude/worktrees/tasks/002-add-light-and-dark-theme-support-to-this-app/**)",
+      "Read(/Users/benjaminhippler/projects/_old_but_keep/ADHD_NOT_CONNER/.auto-claude/worktrees/tasks/002-add-light-and-dark-theme-support-to-this-app/.auto-claude/specs/002-add-light-and-dark-theme-support-to-this-app/**)",
+      "Write(/Users/benjaminhippler/projects/_old_but_keep/ADHD_NOT_CONNER/.auto-claude/worktrees/tasks/002-add-light-and-dark-theme-support-to-this-app/.auto-claude/specs/002-add-light-and-dark-theme-support-to-this-app/**)",
+      "Edit(/Users/benjaminhippler/projects/_old_but_keep/ADHD_NOT_CONNER/.auto-claude/worktrees/tasks/002-add-light-and-dark-theme-support-to-this-app/.auto-claude/specs/002-add-light-and-dark-theme-support-to-this-app/**)",
+      "Read(/Users/benjaminhippler/projects/_old_but_keep/ADHD_NOT_CONNER/.auto-claude/**)",
+      "Write(/Users/benjaminhippler/projects/_old_but_keep/ADHD_NOT_CONNER/.auto-claude/**)",
+      "Edit(/Users/benjaminhippler/projects/_old_but_keep/ADHD_NOT_CONNER/.auto-claude/**)",
+      "Glob(/Users/benjaminhippler/projects/_old_but_keep/ADHD_NOT_CONNER/.auto-claude/**)",
+      "Grep(/Users/benjaminhippler/projects/_old_but_keep/ADHD_NOT_CONNER/.auto-claude/**)",
+      "Bash(*)",
+      "WebFetch(*)",
+      "WebSearch(*)",
+      "mcp__context7__resolve-library-id(*)",
+      "mcp__context7__get-library-docs(*)",
+      "mcp__graphiti-memory__search_nodes(*)",
+      "mcp__graphiti-memory__search_facts(*)",
+      "mcp__graphiti-memory__add_episode(*)",
+      "mcp__graphiti-memory__get_episodes(*)",
+      "mcp__graphiti-memory__get_entity_edge(*)"
+    ]
+  }
+}

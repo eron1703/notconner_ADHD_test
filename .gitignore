@@ -37,6 +37,7 @@ Thumbs.db
 
 # Auto Claude data directory
 .auto-claude/
+<<<<<<< HEAD
 
 # Auto Claude generated files
 .auto-claude-security.json
@@ -45,3 +46,5 @@ Thumbs.db
 .worktrees/
 .security-key
 logs/security/
+=======
+>>>>>>> auto-claude/002-add-light-and-dark-theme-support-to-this-app

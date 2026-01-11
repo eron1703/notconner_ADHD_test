@@ -3,6 +3,7 @@ import './App.css';
 import WelcomePage from './components/WelcomePage';
 import QuestionCard from './components/QuestionCard';
 import ResultsScreen from './components/ResultsScreen';
+import ThemeToggle from './components/ThemeToggle';
 import questionsData from './questions.json';
 
 const shuffleArray = (array) => {
@@ -94,6 +95,7 @@ function App() {
 
   return (
     <div className="App">
+      <ThemeToggle />
       {currentScreen === 'welcome' && (
         <WelcomePage onStart={startTest} />
       )}

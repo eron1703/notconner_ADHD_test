@@ -222,27 +222,27 @@
 
 /* Color Classes for Results */
 .result-green {
-  color: #16a34a;
-  background-color: #f0fdf4;
-  border-color: #bbf7d0;
+  color: var(--success-text);
+  background-color: var(--success-bg);
+  border-color: var(--success-border);
 }
 
 .result-yellow {
-  color: #ca8a04;
-  background-color: #fefce8;
-  border-color: #fef08a;
+  color: var(--warning-text);
+  background-color: var(--warning-bg);
+  border-color: var(--warning-border);
 }
 
 .result-orange {
-  color: #ea580c;
-  background-color: #fff7ed;
-  border-color: #fed7aa;
+  color: var(--warning-text);
+  background-color: var(--warning-bg);
+  border-color: var(--warning-border);
 }
 
 .result-red {
-  color: #dc2626;
-  background-color: #fef2f2;
-  border-color: #fecaca;
+  color: var(--error-text);
+  background-color: var(--error-bg);
+  border-color: var(--error-border);
 }
 
 /* Separator */
